@@ -1,0 +1,9 @@
+{
+    "version":  "1.0.0",
+    "versionCode":  1,
+    "changelog":  "- Нативный интерфейс каталога, поиска, деталей и истории просмотров для Android TV 5.0+\n- Плеер Media3 с пиктограммами Apple TV, мгновенным стартом (250 мс) и быстрой перемоткой\n- Экран проверки и установки обновлений прямо с пульта через GitHub Releases",
+    "downloadUrl":  "https://github.com/q717466-star/sinemo-tv-releases/releases/download/v1.0.0/SinemoTV-v1.0.0.apk",
+    "apkSize":  4359493,
+    "sha256":  "c78bb5ad7f815dcc468b5935b96c3a1a6055414895af697bf650f6597832f267",
+    "publishedAt":  "2026-12-13T15:56:11Z"
+}
