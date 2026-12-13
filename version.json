@@ -1,9 +1,9 @@
 {
-    "version":  "1.2.0",
-    "versionCode":  3,
-    "changelog":  "- Нативный C++ JNI-сейф (libsinemo_vault.so) для API-ключей и токенов балансеров без хранения в BuildConfig/DEX\n- Проверка SHA-256 сертификата подписи при старте и перед установкой OTA-обновлений\n- Шифрование истории и избранного (AES-256-GCM) с поддержкой Android 5–16 и миграцией с v1.1.0\n- Строгая сетевая политика (HTTPS, системные сертификаты) и запрет ADB-бэкапа\n- Обновлённая обфускация R8/ProGuard и удаление debug-логов из релизной сборки",
-    "downloadUrl":  "https://github.com/q717466-star/sinemo-tv-releases/releases/download/v1.2.0/SinemoTV-v1.2.0.apk",
-    "apkSize":  4805328,
-    "sha256":  "fd6589b3b68d677c97de5d7851f5e835d5118ec7a92a096bb31cab27a5e62348",
-    "publishedAt":  "2026-12-13T17:16:17Z"
+    "version":  "1.3.0",
+    "versionCode":  4,
+    "changelog":  "- Защищённый DNS Cloudflare DoH (1.1.1.1) включён по умолчанию (с резервом Google DoH и системного DNS)\n- Строгий системный TLS для DoH и TMDB на Android 7+ (API 24+)\n- Пользовательский прокси HTTP / SOCKS5 (хост, порт, опционально логин/пароль) в «Настройках» с шифрованием через AES-256-GCM\n- Переключение DNS и прокси на лету без перезапуска приложения + кнопка «Проверить сеть»",
+    "downloadUrl":  "https://github.com/q717466-star/sinemo-tv-releases/releases/download/v1.3.0/SinemoTV-v1.3.0.apk",
+    "apkSize":  4816121,
+    "sha256":  "7d295e713dfb89abf84a52e858887fa376a386ebb7cedb9b14d0408b6016753a",
+    "publishedAt":  "2026-12-13T17:37:02Z"
 }
