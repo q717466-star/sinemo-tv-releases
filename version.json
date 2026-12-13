@@ -1,9 +1,9 @@
-﻿{
-    "version":  "1.1.0",
-    "versionCode":  2,
-    "changelog":  "- Постоянная release-подпись APK для бесшовных OTA-обновлений\n- Резервные балансеры Collaps HD и Kodik при отсутствии фильма в Alloha\n- Интеграция с «Продолжить просмотр» Google TV / Android TV (Watch Next + deep link)\n- Системный MediaSession и автогерцовка экрана (AFR 24/50/60 Гц)\n- Масштаб субтитров, очистка видеокэша и автоочистка временных APK",
-    "downloadUrl":  "https://github.com/q717466-star/sinemo-tv-releases/releases/download/v1.1.0/SinemoTV-v1.1.0.apk",
-    "apkSize":  4843191,
-    "sha256":  "13dc5d2244b4f39e97c260809336af7f7ae9a3d37f647ebc7069eb38dbe48e00",
-    "publishedAt":  "2026-12-13T16:19:44Z"
+{
+    "version":  "1.2.0",
+    "versionCode":  3,
+    "changelog":  "- Нативный C++ JNI-сейф (libsinemo_vault.so) для API-ключей и токенов балансеров без хранения в BuildConfig/DEX\n- Проверка SHA-256 сертификата подписи при старте и перед установкой OTA-обновлений\n- Шифрование истории и избранного (AES-256-GCM) с поддержкой Android 5–16 и миграцией с v1.1.0\n- Строгая сетевая политика (HTTPS, системные сертификаты) и запрет ADB-бэкапа\n- Обновлённая обфускация R8/ProGuard и удаление debug-логов из релизной сборки",
+    "downloadUrl":  "https://github.com/q717466-star/sinemo-tv-releases/releases/download/v1.2.0/SinemoTV-v1.2.0.apk",
+    "apkSize":  4805328,
+    "sha256":  "fd6589b3b68d677c97de5d7851f5e835d5118ec7a92a096bb31cab27a5e62348",
+    "publishedAt":  "2026-12-13T17:16:17Z"
 }
